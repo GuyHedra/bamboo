@@ -1,0 +1,502 @@
+{
+  "version": 9,
+  "structureType": "Multi-Layer Prism",
+  "sphericalSubType": "Icosahedron",
+  "singleLayerParams": {
+    "N": 3,
+    "bottomRadius": 60,
+    "topRadius": 60,
+    "strutLength": 126,
+    "handedness": "right"
+  },
+  "multiLayerParams": {
+    "N": 5,
+    "L": 5,
+    "layers": [
+      {
+        "bottomRadius": 82,
+        "topRadius": 110,
+        "strutLength": 189.9,
+        "handedness": "left",
+        "verticalTendons": false
+      },
+      {
+        "bottomRadius": 110,
+        "topRadius": 92,
+        "strutLength": 189.9,
+        "handedness": "right",
+        "verticalTendons": false
+      },
+      {
+        "bottomRadius": 92,
+        "topRadius": 63,
+        "strutLength": 189.9,
+        "handedness": "left",
+        "verticalTendons": false
+      },
+      {
+        "bottomRadius": 63,
+        "topRadius": 30,
+        "strutLength": 189.9,
+        "handedness": "right",
+        "verticalTendons": false
+      },
+      {
+        "bottomRadius": 30,
+        "topRadius": 11,
+        "strutLength": 189.9,
+        "handedness": "left",
+        "verticalTendons": false
+      }
+    ],
+    "interfaces": [
+      {
+        "overlap": 20,
+        "bbOffset": 0,
+        "ttOffset": 0,
+        "bbTendons": true,
+        "ttTendons": true
+      },
+      {
+        "overlap": 20,
+        "bbOffset": 0,
+        "ttOffset": 0,
+        "bbTendons": false,
+        "ttTendons": true
+      },
+      {
+        "overlap": 20,
+        "bbOffset": 0,
+        "ttOffset": 0,
+        "bbTendons": false,
+        "ttTendons": true
+      },
+      {
+        "overlap": 20,
+        "bbOffset": 0,
+        "ttOffset": 0,
+        "bbTendons": false,
+        "ttTendons": true
+      }
+    ]
+  },
+  "sphericalParams": {
+    "strutLength": 126,
+    "triangleLengthRatio": 1
+  },
+  "materials": [
+    {
+      "name": "Stainless steel",
+      "youngsModulus": 5000
+    },
+    {
+      "name": "Nylon cord",
+      "youngsModulus": 100
+    }
+  ],
+  "singleLayerComponentTypes": {
+    "tendonShape": "round",
+    "strutType": {
+      "materialName": "Stainless steel",
+      "diameter": 5.8,
+      "sagitta": 12,
+      "theta": 0
+    },
+    "bottomWaistTendonType": {
+      "width": 2,
+      "thickness": 1,
+      "materialName": "Nylon cord",
+      "diameter": 1.6,
+      "stretchFactor": 1.1
+    },
+    "topWaistTendonType": {
+      "width": 2,
+      "thickness": 1,
+      "materialName": "Nylon cord",
+      "diameter": 1.6,
+      "stretchFactor": 1.1
+    },
+    "verticalTendonType": {
+      "width": 2,
+      "thickness": 1,
+      "materialName": "Nylon cord",
+      "diameter": 1.6,
+      "stretchFactor": 1.05
+    }
+  },
+  "multiLayerComponentTypes": {
+    "tendonShape": "round",
+    "strutType": {
+      "materialName": "Stainless steel",
+      "diameter": 6,
+      "sagitta": 0,
+      "theta": 0
+    },
+    "bottomWaistTendonType": {
+      "width": 2,
+      "thickness": 1,
+      "materialName": "Nylon cord",
+      "diameter": 1,
+      "stretchFactor": 1.1
+    },
+    "topWaistTendonType": {
+      "width": 2,
+      "thickness": 1,
+      "materialName": "Nylon cord",
+      "diameter": 1,
+      "stretchFactor": 1.1
+    },
+    "interfaceWaistTendonType": {
+      "width": 2,
+      "thickness": 1,
+      "materialName": "Nylon cord",
+      "diameter": 1,
+      "stretchFactor": 1.1
+    },
+    "verticalTendonType": {
+      "width": 2,
+      "thickness": 1,
+      "materialName": "Nylon cord",
+      "diameter": 1,
+      "stretchFactor": 1.05
+    },
+    "bottomBottomTendonType": {
+      "width": 2,
+      "thickness": 1,
+      "materialName": "Nylon cord",
+      "diameter": 1,
+      "stretchFactor": 1.05
+    },
+    "topTopTendonType": {
+      "width": 2,
+      "thickness": 1,
+      "materialName": "Nylon cord",
+      "diameter": 1,
+      "stretchFactor": 1.05
+    }
+  },
+  "sphericalComponentTypes": {
+    "tendonShape": "round",
+    "tendonTopology": "perimeter",
+    "strutType": {
+      "materialName": "Stainless steel",
+      "diameter": 5.8,
+      "sagitta": 12,
+      "theta": 180
+    },
+    "tendonType": {
+      "width": 2,
+      "thickness": 1,
+      "materialName": "Nylon cord",
+      "diameter": 1.6,
+      "stretchFactor": 1.3
+    },
+    "squareTendonType": {
+      "width": 2,
+      "thickness": 1,
+      "materialName": "Nylon cord",
+      "diameter": 1.6,
+      "stretchFactor": 1.3
+    },
+    "triangleTendonType": {
+      "width": 2,
+      "thickness": 1,
+      "materialName": "Nylon cord",
+      "diameter": 1.6,
+      "stretchFactor": 1.3
+    },
+    "pentagonTendonType": {
+      "width": 2,
+      "thickness": 1,
+      "materialName": "Nylon cord",
+      "diameter": 1.6,
+      "stretchFactor": 1.3
+    }
+  },
+  "colorKeyVertices": false,
+  "strutColor": "#C0C4CC",
+  "tendonColor": "#111111",
+  "maxRadius": 150,
+  "maxStrut": 200,
+  "hardwareProfile": {
+    "debugMode": false,
+    "strutProfile": {
+      "outsideDiameter": 5.8,
+      "ellipseMajor": 5.4,
+      "ellipseMinor": 4.8,
+      "insertionDepth": 6,
+      "chamfer": 0.7,
+      "toleranceOffset": 0
+    },
+    "ribbonProfile": {
+      "width": 1.5,
+      "thickness": 1.5
+    }
+  },
+  "showStruts": true,
+  "showTendons": true,
+  "pegDebugOn": false,
+  "pegDebugLayers": {
+    "frame": true,
+    "cutPlane": true,
+    "landingRects": true,
+    "ellipse": false,
+    "actualDir": true
+  },
+  "timeline": {
+    "lengthSec": 6,
+    "fps": 30,
+    "solveMode": "balanced",
+    "channels": {
+      "orientation.x": {
+        "enabled": false,
+        "min": 0,
+        "max": 360,
+        "keys": [
+          {
+            "t": 0,
+            "v": 0,
+            "interp": "linear"
+          },
+          {
+            "t": 6,
+            "v": 360,
+            "interp": "linear"
+          }
+        ]
+      },
+      "orientation.y": {
+        "enabled": false,
+        "min": 0,
+        "max": 360,
+        "keys": [
+          {
+            "t": 0,
+            "v": 0,
+            "interp": "linear"
+          },
+          {
+            "t": 6,
+            "v": 360,
+            "interp": "linear"
+          }
+        ]
+      },
+      "orientation.z": {
+        "enabled": false,
+        "min": 0,
+        "max": 360,
+        "keys": [
+          {
+            "t": 0,
+            "v": 0,
+            "interp": "linear"
+          },
+          {
+            "t": 6,
+            "v": 360,
+            "interp": "linear"
+          }
+        ]
+      },
+      "zoom": {
+        "enabled": false,
+        "min": 0.6,
+        "max": 1.4,
+        "keys": [
+          {
+            "t": 0,
+            "v": 0.6
+          },
+          {
+            "t": 6,
+            "v": 1.4
+          }
+        ]
+      },
+      "strutColor": {
+        "enabled": false,
+        "keys": [
+          {
+            "t": 0,
+            "hex": "#C0C4CC"
+          },
+          {
+            "t": 6,
+            "hex": "#FF8800"
+          }
+        ]
+      },
+      "theta": {
+        "enabled": false,
+        "min": 0,
+        "max": 180,
+        "keys": [
+          {
+            "t": 0,
+            "v": 0
+          },
+          {
+            "t": 6,
+            "v": 180
+          }
+        ]
+      },
+      "sagitta": {
+        "enabled": false,
+        "min": 0,
+        "max": 20,
+        "keys": [
+          {
+            "t": 0,
+            "v": 0
+          },
+          {
+            "t": 6,
+            "v": 20
+          }
+        ]
+      },
+      "strutDiameter": {
+        "enabled": false,
+        "min": 3,
+        "max": 10,
+        "keys": [
+          {
+            "t": 0,
+            "v": 3
+          },
+          {
+            "t": 6,
+            "v": 10
+          }
+        ]
+      },
+      "triangleLengthRatio": {
+        "enabled": false,
+        "min": 0.3,
+        "max": 3,
+        "keys": [
+          {
+            "t": 0,
+            "v": 0.3
+          },
+          {
+            "t": 6,
+            "v": 3
+          }
+        ]
+      },
+      "radius.bottom": {
+        "enabled": false,
+        "min": 0,
+        "max": 112,
+        "keys": [
+          {
+            "t": 0,
+            "v": 56
+          },
+          {
+            "t": 6,
+            "v": 56
+          }
+        ]
+      },
+      "radius.top": {
+        "enabled": false,
+        "min": 0,
+        "max": 50,
+        "keys": [
+          {
+            "t": 0,
+            "v": 25
+          },
+          {
+            "t": 6,
+            "v": 25
+          }
+        ]
+      },
+      "radius.iface.0": {
+        "enabled": false,
+        "min": 0,
+        "max": 148,
+        "keys": [
+          {
+            "t": 0,
+            "v": 74
+          },
+          {
+            "t": 6,
+            "v": 74
+          }
+        ]
+      },
+      "radius.iface.1": {
+        "enabled": false,
+        "min": 0,
+        "max": 96,
+        "keys": [
+          {
+            "t": 0,
+            "v": 48
+          },
+          {
+            "t": 6,
+            "v": 48
+          }
+        ]
+      },
+      "radius.iface.2": {
+        "enabled": false,
+        "min": 0,
+        "max": 50,
+        "keys": [
+          {
+            "t": 0,
+            "v": 25
+          },
+          {
+            "t": 6,
+            "v": 25
+          }
+        ]
+      },
+      "radius.iface.3": {
+        "enabled": false,
+        "min": 0,
+        "max": 50,
+        "keys": [
+          {
+            "t": 0,
+            "v": 25
+          },
+          {
+            "t": 6,
+            "v": 25
+          }
+        ]
+      }
+    }
+  },
+  "locks": {
+    "singleRadiusLock": true,
+    "tendonDiameterLock": true,
+    "tendonStretchLock": true,
+    "strutLock": true,
+    "overlapLock": true,
+    "radiusLocks": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "ifaceRadiusLocks": [
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+}

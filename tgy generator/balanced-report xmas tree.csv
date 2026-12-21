@@ -1,0 +1,113 @@
+# Component Type,Count,Avg Equilibrium Length (mm),Avg Rest Length (mm),Avg Strain,Avg Force (g)
+# Bottom Waist Tendons,5,94.9797,89.7708,0.058023,4.5572
+# Top Waist Tendons,5,11.7772,11.7557,0.001831,0.1438
+# Interface Waist Tendons,40,43.8927,41.4364,0.048187,3.7846
+# Bottom-to-Bottom Tendons,5,64.239,62.0075,0.035987,2.8264
+# Top-to-Top Tendons,20,127.3242,124.6681,0.024729,1.9422
+# Struts,25,182.8956,182.9,-0.000024,-3.4136
+
+Name,Type,From,To,Equilibrium Length (mm),Rest Length (mm),Strain,Force (g)
+bottom_waist_tendon_0,tendon,V0,V1,95.0037,89.7708,0.058291,4.5782
+bottom_waist_tendon_1,tendon,V1,V2,94.9532,89.7708,0.057728,4.534
+bottom_waist_tendon_2,tendon,V2,V3,94.9302,89.7708,0.057472,4.5139
+bottom_waist_tendon_3,tendon,V3,V4,94.9724,89.7708,0.057943,4.5508
+bottom_waist_tendon_4,tendon,V4,V0,95.0388,89.7708,0.058682,4.6089
+top_waist_tendon_0,tendon,V45,V46,11.7771,11.7557,0.001819,0.1428
+top_waist_tendon_1,tendon,V46,V47,11.7769,11.7557,0.001802,0.1416
+top_waist_tendon_2,tendon,V47,V48,11.7772,11.7557,0.001826,0.1434
+top_waist_tendon_3,tendon,V48,V49,11.7775,11.7557,0.001857,0.1458
+top_waist_tendon_4,tendon,V49,V45,11.7775,11.7557,0.001852,0.1455
+interface_waist_tendon_L0_0,tendon,V5,V10,69.8539,63.4889,0.100253,7.8739
+interface_waist_tendon_L0_1,tendon,V10,V9,66.6113,63.4889,0.049179,3.8625
+interface_waist_tendon_L0_2,tendon,V6,V11,69.8632,63.4889,0.1004,7.8854
+interface_waist_tendon_L0_3,tendon,V11,V5,66.6094,63.4889,0.04915,3.8602
+interface_waist_tendon_L0_4,tendon,V7,V12,69.8165,63.4889,0.099663,7.8275
+interface_waist_tendon_L0_5,tendon,V12,V6,66.6015,63.4889,0.049026,3.8505
+interface_waist_tendon_L0_6,tendon,V8,V13,69.7844,63.4889,0.099158,7.7879
+interface_waist_tendon_L0_7,tendon,V13,V7,66.5994,63.4889,0.048992,3.8478
+interface_waist_tendon_L0_8,tendon,V9,V14,69.8063,63.4889,0.099503,7.815
+interface_waist_tendon_L0_9,tendon,V14,V8,66.6044,63.4889,0.049071,3.854
+interface_waist_tendon_L1_0,tendon,V15,V20,54.0171,50.0046,0.080243,6.3023
+interface_waist_tendon_L1_1,tendon,V20,V19,53.5443,50.0046,0.070789,5.5597
+interface_waist_tendon_L1_2,tendon,V16,V21,54.0294,50.0046,0.08049,6.3217
+interface_waist_tendon_L1_3,tendon,V21,V15,53.5596,50.0046,0.071094,5.5837
+interface_waist_tendon_L1_4,tendon,V17,V22,54.0413,50.0046,0.080727,6.3403
+interface_waist_tendon_L1_5,tendon,V22,V16,53.5687,50.0046,0.071275,5.598
+interface_waist_tendon_L1_6,tendon,V18,V23,54.0346,50.0046,0.080593,6.3297
+interface_waist_tendon_L1_7,tendon,V23,V17,53.5576,50.0046,0.071053,5.5805
+interface_waist_tendon_L1_8,tendon,V19,V24,54.0212,50.0046,0.080325,6.3087
+interface_waist_tendon_L1_9,tendon,V24,V18,53.5438,50.0046,0.070779,5.559
+interface_waist_tendon_L2_0,tendon,V25,V30,36.5654,35.3965,0.033024,2.5937
+interface_waist_tendon_L2_1,tendon,V30,V29,36.497,35.3965,0.03109,2.4418
+interface_waist_tendon_L2_2,tendon,V26,V31,36.5692,35.3965,0.033131,2.6021
+interface_waist_tendon_L2_3,tendon,V31,V25,36.499,35.3965,0.031148,2.4463
+interface_waist_tendon_L2_4,tendon,V27,V32,36.5699,35.3965,0.033151,2.6037
+interface_waist_tendon_L2_5,tendon,V32,V26,36.4976,35.3965,0.031107,2.4431
+interface_waist_tendon_L2_6,tendon,V28,V33,36.5663,35.3965,0.033048,2.5956
+interface_waist_tendon_L2_7,tendon,V33,V27,36.4943,35.3965,0.031016,2.436
+interface_waist_tendon_L2_8,tendon,V29,V34,36.5636,35.3965,0.032971,2.5896
+interface_waist_tendon_L2_9,tendon,V34,V28,36.494,35.3965,0.031006,2.4352
+interface_waist_tendon_L3_0,tendon,V35,V40,17.0349,16.8555,0.010647,0.8362
+interface_waist_tendon_L3_1,tendon,V40,V39,17.0279,16.8555,0.01023,0.8035
+interface_waist_tendon_L3_2,tendon,V36,V41,17.0364,16.8555,0.010735,0.8431
+interface_waist_tendon_L3_3,tendon,V41,V35,17.0287,16.8555,0.010275,0.807
+interface_waist_tendon_L3_4,tendon,V37,V42,17.0374,16.8555,0.010792,0.8476
+interface_waist_tendon_L3_5,tendon,V42,V36,17.03,16.8555,0.010355,0.8133
+interface_waist_tendon_L3_6,tendon,V38,V43,17.0363,16.8555,0.01073,0.8427
+interface_waist_tendon_L3_7,tendon,V43,V37,17.03,16.8555,0.010353,0.8131
+interface_waist_tendon_L3_8,tendon,V39,V44,17.0349,16.8555,0.010646,0.8361
+interface_waist_tendon_L3_9,tendon,V44,V38,17.0287,16.8555,0.010279,0.8073
+bottom_bottom_tendon_L0_0,tendon,V10,V0,64.2572,62.0075,0.036282,2.8495
+bottom_bottom_tendon_L0_1,tendon,V11,V1,64.285,62.0075,0.036729,2.8847
+bottom_bottom_tendon_L0_2,tendon,V12,V2,64.2459,62.0075,0.036099,2.8352
+bottom_bottom_tendon_L0_3,tendon,V13,V3,64.2,62.0075,0.035358,2.777
+bottom_bottom_tendon_L0_4,tendon,V14,V4,64.2069,62.0075,0.035469,2.7857
+top_top_tendon_L0_0,tendon,V5,V15,49.3341,47.6204,0.035985,2.8263
+top_top_tendon_L0_1,tendon,V6,V16,49.3358,47.6204,0.036022,2.8291
+top_top_tendon_L0_2,tendon,V7,V17,49.3006,47.6204,0.035282,2.771
+top_top_tendon_L0_3,tendon,V8,V18,49.2806,47.6204,0.034863,2.7382
+top_top_tendon_L0_4,tendon,V9,V19,49.2997,47.6204,0.035263,2.7695
+top_top_tendon_L1_0,tendon,V15,V25,125.3349,121.2027,0.034093,2.6777
+top_top_tendon_L1_1,tendon,V16,V26,125.2692,121.2027,0.033551,2.6351
+top_top_tendon_L1_2,tendon,V17,V27,125.1832,121.2027,0.032841,2.5793
+top_top_tendon_L1_3,tendon,V18,V28,125.1986,121.2027,0.032968,2.5893
+top_top_tendon_L1_4,tendon,V19,V29,125.2911,121.2027,0.033731,2.6493
+top_top_tendon_L2_0,tendon,V25,V35,161.5448,158.3234,0.020347,1.5981
+top_top_tendon_L2_1,tendon,V26,V36,161.4384,158.3234,0.019675,1.5453
+top_top_tendon_L2_2,tendon,V27,V37,161.3865,158.3234,0.019347,1.5195
+top_top_tendon_L2_3,tendon,V28,V38,161.4629,158.3234,0.01983,1.5574
+top_top_tendon_L2_4,tendon,V29,V39,161.5603,158.3234,0.020445,1.6057
+top_top_tendon_L3_0,tendon,V35,V45,173.2493,171.5258,0.010048,0.7892
+top_top_tendon_L3_1,tendon,V36,V46,173.2026,171.5258,0.009775,0.7678
+top_top_tendon_L3_2,tendon,V37,V47,173.2251,171.5258,0.009907,0.7781
+top_top_tendon_L3_3,tendon,V38,V48,173.2857,171.5258,0.01026,0.8058
+top_top_tendon_L3_4,tendon,V39,V49,173.3005,171.5258,0.010347,0.8126
+strut_L0_0,strut,V0,V6,182.8929,182.9,-0.000039,-5.5215
+strut_L0_1,strut,V1,V7,182.8929,182.9,-0.000039,-5.4591
+strut_L0_2,strut,V2,V8,182.893,182.9,-0.000038,-5.421
+strut_L0_3,strut,V3,V9,182.893,182.9,-0.000039,-5.4473
+strut_L0_4,strut,V4,V5,182.8929,182.9,-0.000039,-5.51
+strut_L1_0,strut,V10,V16,182.8926,182.9,-0.00004,-5.7106
+strut_L1_1,strut,V11,V17,182.8926,182.9,-0.00004,-5.7118
+strut_L1_2,strut,V12,V18,182.8927,182.9,-0.00004,-5.6702
+strut_L1_3,strut,V13,V19,182.8927,182.9,-0.00004,-5.6459
+strut_L1_4,strut,V14,V15,182.8927,182.9,-0.00004,-5.6698
+strut_L2_0,strut,V20,V26,182.8955,182.9,-0.000025,-3.4917
+strut_L2_1,strut,V21,V27,182.8955,182.9,-0.000025,-3.4699
+strut_L2_2,strut,V22,V28,182.8955,182.9,-0.000024,-3.4577
+strut_L2_3,strut,V23,V29,182.8955,182.9,-0.000025,-3.4712
+strut_L2_4,strut,V24,V25,182.8955,182.9,-0.000025,-3.4927
+strut_L3_0,strut,V30,V36,182.8979,182.9,-0.000012,-1.6459
+strut_L3_1,strut,V31,V37,182.8979,182.9,-0.000012,-1.6307
+strut_L3_2,strut,V32,V38,182.8979,182.9,-0.000012,-1.6348
+strut_L3_3,strut,V33,V39,182.8979,182.9,-0.000012,-1.6521
+strut_L3_4,strut,V34,V35,182.8979,182.9,-0.000012,-1.6586
+strut_L4_0,strut,V40,V46,182.899,182.9,-0.000005,-0.7714
+strut_L4_1,strut,V41,V47,182.899,182.9,-0.000006,-0.7829
+strut_L4_2,strut,V42,V48,182.899,182.9,-0.000006,-0.809
+strut_L4_3,strut,V43,V49,182.8989,182.9,-0.000006,-0.8135
+strut_L4_4,strut,V44,V45,182.899,182.9,-0.000006,-0.7904
+
+# Converged,true
+# Equilibrium validated,true
+# Iterations,1558954
